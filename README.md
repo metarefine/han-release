@@ -1,72 +1,74 @@
 <div align="center">
 
-![Han — 让写代码，像海风一样轻](assets/han-hero.svg)
+![Han — Write code as lightly as a sea breeze](assets/han-hero-en.svg)
+
+**English** · **[简体中文](README.zh-CN.md)**
 
 [![Latest Release](https://img.shields.io/badge/Release-v1.8.1-00D2C1?style=for-the-badge)](https://github.com/metarefine/han-release/releases/tag/v1.8.1)
 [![Terminal-Bench 2.1](https://img.shields.io/badge/Terminal--Bench%202.1-91.01%25%20(81%2F89)-22C55E?style=for-the-badge)](https://www.tbench.ai/news/terminal-bench-2-1)
-[![KV Cache](https://img.shields.io/badge/KV--Cache%20Hit-92.27%25-0FB6F1?style=for-the-badge)](#terminal-bench-21-评测结果)
-[![Cost](https://img.shields.io/badge/89%20Tasks%20Cost-%2411.17%20Peak%20%7C%20%245.59%20Off-F59E0B?style=for-the-badge)](#terminal-bench-21-评测结果)
+[![KV Cache](https://img.shields.io/badge/KV--Cache%20Hit-92.27%25-0FB6F1?style=for-the-badge)](#terminal-bench-21-results)
+[![Cost](https://img.shields.io/badge/89%20Tasks%20Cost-%2411.17%20Peak%20%7C%20%245.59%20Off-F59E0B?style=for-the-badge)](#terminal-bench-21-results)
 
-**单文件，零依赖，为轻量模型提供旗舰级工程能力。**
+**Single-file, zero dependencies — bringing flagship-grade engineering performance to lightweight models.**
 
 </div>
 
 ---
 
-**Han** 是一款面向真实工程任务的**单文件 AI 编程工作台**，零依赖、解压即用。输入一条报错信息或一份需求，Han 会自动完成**问题复现 → 跨模块根因定位 → 代码修改 → 回归测试**的完整闭环。原生桌面工作台支持逐行审阅 Diff，也可在终端或本地浏览器中使用。
+**Han** is a **single-file AI coding workbench** built for real-world software engineering — zero runtime dependencies, extract and run. Hand it an error log or a feature spec, and Han drives the full loop: **reproduce the issue → trace root causes across modules → apply targeted code changes → verify with regression tests**. Review diffs line by line in the native desktop workbench, or stay in your terminal or local browser.
 
-引擎内置本地**短程态核（DA）**，不增加额外模型调用，可在毫秒级完成长程任务的上下文保活、并行探索与算力调档，使轻量开源模型具备旗舰级工程交付能力，同时显著降低 API 成本。
+Under the hood, Han's local **Short-Range State Kernel (DA)** runs with zero extra model calls, making millisecond decisions on long-horizon context retention, parallel exploration, and reasoning effort — unlocking flagship-grade delivery from lightweight open-weight models at a fraction of the API cost.
 
 ---
 
-## 下载 Han v1.8.1
+## Download Han v1.8.1
 
-> 无需安装 Node.js 或 Python 运行环境；全平台原生单文件分发，项目代码与 API Key 均保存在本地。
+> No Node.js or Python environment required. Distributed as native single binaries — your source code and API keys always stay local.
 
-| 平台与形态 | 下载链接 | 启动方式 |
+| Platform | Download | Launch |
 | --- | --- | --- |
-| **Windows x64 桌面工作台** | [下载 ZIP · 9.1 MiB](https://github.com/metarefine/han-release/releases/download/v1.8.1/han-gui-v1.8.1.zip) | 解压后双击 `han-gui-v1.8.1.exe` 即开即用 |
-| **Windows x64 终端 CLI** | [下载 EXE · 16.9 MiB](https://github.com/metarefine/han-release/releases/download/v1.8.1/han-v1.8.1.exe) | 在 PowerShell 中运行 `.\han-v1.8.1.exe chat` |
-| **Linux x86_64 终端 CLI** | [下载可执行文件 · 17.9 MiB](https://github.com/metarefine/han-release/releases/download/v1.8.1/han-linux-x86_64-v1.8.1) | `chmod +x han-linux-x86_64-v1.8.1 && ./han-linux-x86_64-v1.8.1 chat` |
+| **Windows x64 Desktop Workbench** | [Download ZIP · 9.1 MiB](https://github.com/metarefine/han-release/releases/download/v1.8.1/han-gui-v1.8.1.zip) | Extract and double-click `han-gui-v1.8.1.exe` |
+| **Windows x64 CLI** | [Download EXE · 16.9 MiB](https://github.com/metarefine/han-release/releases/download/v1.8.1/han-v1.8.1.exe) | Run `.\han-v1.8.1.exe chat` in PowerShell |
+| **Linux x86_64 CLI** | [Download Binary · 17.9 MiB](https://github.com/metarefine/han-release/releases/download/v1.8.1/han-linux-x86_64-v1.8.1) | `chmod +x han-linux-x86_64-v1.8.1 && ./han-linux-x86_64-v1.8.1 chat` |
 
-[查看全部历史版本（Releases）](https://github.com/metarefine/han-release/releases)
+[View all releases](https://github.com/metarefine/han-release/releases)
 
 ---
 
-## Terminal-Bench 2.1 评测结果
+## Terminal-Bench 2.1 Results
 
-**Han v1.8.0 × DeepSeek-V4.1-Flash** · Max 档 · 全量 89 题单轮实测
+**Han v1.8.0 × DeepSeek-V4.1-Flash** · Max effort · Full 89-task single-sweep evaluation
 
-![Han v1.8.0 Terminal-Bench 2.1 通过率与成本效率对标](assets/tb21-benchmark.svg)
+![Han v1.8.0 Terminal-Bench 2.1 Pass Rate & Cost-Efficiency Comparison](assets/tb21-benchmark-en.svg)
 
-在 [Terminal-Bench 2.1](https://www.tbench.ai/news/terminal-bench-2-1) 全量 89 项任务中，Han v1.8.0 搭配 DeepSeek-V4.1-Flash 单轮通过 **81 / 89**，通过率 **91.01%**；全程 0 OOM、0 配额截停，KV-Cache 命中率 92.27%。
+Across all 89 tasks in [Terminal-Bench 2.1](https://www.tbench.ai/news/terminal-bench-2-1), Han v1.8.0 paired with DeepSeek-V4.1-Flash achieved **81 / 89 (91.01%)** with 0 OOMs, 0 request-cap terminations, and a **92.27% KV-Cache hit rate**.
 
-| 难度分层 | 通过 / 总计 | 通过率 |
+| Difficulty | Passed / Total | Pass Rate |
 | --- | ---: | ---: |
 | Easy | 4 / 4 | 100.0% |
 | Medium | 51 / 55 | 92.7% |
 | Hard | 26 / 30 | 86.7% |
-| **全量** | **81 / 89** | **91.01%** |
+| **Total** | **81 / 89** | **91.01%** |
 
-16 个任务领域中有 9 个全部通过（100%）；82 题正常完成，7 题到达实际耗时上限。
+9 out of 16 task domains passed at 100%; 82 tasks completed cleanly and 7 reached the wall-clock deadline.
 
-### 与官方榜单对比
+### Comparison with Official Leaderboard
 
-- **通过率与排名**：91.01% 高于官方榜 GPT-6 Astra (high) + Codex 的 87.4%（+3.61 个百分点），在全部 22 项官方记录中排名第一；作为开源权重方案，领先原开源第一 Muse Spark 1.1 + mini-SWE-agent（76.2%）14.81 个百分点。
-- **成本效率**：全量 89 题总费用为 **\$11.17**（约 ¥74.5，高峰价）/ **\$5.59**（约 ¥37.2，低谷 5 折）；单题通关成本 **\$0.138**（约 ¥0.92）/ **\$0.069**（约 ¥0.46）。总成本约为 GPT-6 Astra + Codex（\$154.7）的 1/13.8，低谷时段约为 1/27.7。
-- **帕累托最优**：以官方榜 22 项记录为对照，Han v1.8.0 是唯一 Pareto 前沿点，以更低成本、更高通过率严格支配全部 22 项记录。
-- **Hard 任务**：30 道 Hard 任务通过 26 道（86.7%），覆盖 OCaml GC 修复、路径追踪渲染与逆向、张量并行、MIPS 解释器、LLM 推理批处理调度、FEAL 差分/线性密码分析等任务。
+- **Accuracy & Ranking**: 91.01% exceeds the official leaderboard's top entry, GPT-6 Astra (high) + Codex at 87.4% (+3.61 pp), ranking #1 across all 22 official records — and outperforming the top open-weight entry, Muse Spark 1.1 + mini-SWE-agent (76.2%), by +14.81 pp.
+- **Cost Efficiency**: Total API cost across all 89 tasks is **\$11.17** (peak) / **\$5.59** (off-peak, 50% off), or **\$0.138** / **\$0.069** per solved task — roughly **1/13.8** the cost of GPT-6 Astra + Codex (\$154.7) at peak pricing, and **1/27.7** off-peak.
+- **Pareto Optimality**: Compared against all 22 official leaderboard records, Han v1.8.0 sits as the sole Pareto-optimal frontier point, strictly dominating every entry on both accuracy and cost.
+- **Hard Tasks**: Solved 26 of 30 Hard tasks (86.7%), including OCaml garbage collector debugging, C path-tracing rendering and scene inversion, PyTorch tensor parallelism, MIPS interpreter implementation, LLM inference batching scheduler, and FEAL differential/linear cryptanalysis.
 
-> 注：Han 数据为 v1.8.0 在 Terminal-Bench 2.1 全量 89 题上的单轮（k=1）自测结果，二项标准误约 ±3.0%；[官方榜单](https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench-2-1/latest/leaderboard)采用每题 5 轮（k=5）均值与单轮折算耗费口径。
+> Note: Han results reflect self-evaluation of v1.8.0 on all 89 Terminal-Bench 2.1 tasks (k=1, binomial SE ≈ ±3.0%). The [official leaderboard](https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench-2-1/latest/leaderboard) reports k=5 averages and single-sweep normalized costs.
 
 ---
 
-## 三步上手
+## Quick Start
 
-1. **接入模型。** 在工作台「设置」中选择服务商并填写 API Key，支持 DeepSeek、OpenAI、Anthropic、OpenRouter 以及本地 Ollama。终端用户将 `chat` 替换为 `--web`，即可启动本地图形工作台。
-2. **打开项目。** 选择本地代码仓库即可开始。探索架构时可切换至**只读模式**；需要修改代码时切换至**工作区可写模式**。
-3. **描述目标。** 直接说明问题现象、预期结果和需要保留的约束：
+1. **Connect a model.** Open **Settings** in the workbench, pick a provider, and add your API key. Han supports DeepSeek, OpenAI, Anthropic, OpenRouter, and local Ollama. CLI users can replace `chat` with `--web` to launch the local web workbench.
+2. **Open a project.** Select any local repository. Use **read-only mode** while exploring the codebase, and switch to **workspace-writable mode** when you are ready for Han to make edits.
+3. **Describe the goal.** State the symptom, expected behavior, and constraints to preserve:
 
-> 导出的 CSV 用 Excel 打开后，中文列名变成了乱码。请先用一条含中文的记录复现问题，修复后补上回归测试，保留现有的列顺序和日期格式。
+> Chinese column headers turn into garbled characters when opening exported CSV files in Excel. Reproduce the issue with a sample record containing Chinese text, fix the root cause, add a regression test, and preserve existing column order and date formatting.
 
-完成后，可在桌面工作台逐行审阅 Diff 与测试报告并合并；再次打开项目时，历史会话可直接续跑。
+Review the clean line-by-line diff and test results in the workbench before merging. Reopen the project anytime to resume previous sessions seamlessly.
