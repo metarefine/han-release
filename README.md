@@ -21,32 +21,6 @@ Under the hood, Han's local **Short-Range State Kernel (DA)** runs with zero ext
 
 ---
 
-## Download Han v2.0.5
-
-> No Node.js or Python environment required. Choose the download that matches your platform.
-
-| Platform | Download | Launch |
-| --- | --- | --- |
-| **Windows x64 Desktop Workbench** | [Download ZIP · 10.4 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-gui-v2.0.5.zip) | Extract and double-click `han-gui-v2.0.5.exe` |
-| **Windows x64 Desktop Workbench** | [Download EXE · 18.9 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-gui-v2.0.5.exe) | Double-click the EXE to launch the same app without extracting a ZIP |
-| **Windows x64 CLI** | [Download EXE · 18.9 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-v2.0.5.exe) | Run `.\han-v2.0.5.exe chat` in PowerShell |
-| **Linux x86_64 CLI** | [Download Binary · 20.2 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-linux-x86_64-v2.0.5) | `chmod +x han-linux-x86_64-v2.0.5 && ./han-linux-x86_64-v2.0.5 chat` |
-
-[Release notes](https://github.com/metarefine/han-release/releases/tag/v2.0.5) · [SHA-256 checksums](https://github.com/metarefine/han-release/releases/download/v2.0.5/SHA256SUMS.txt) · [View all releases](https://github.com/metarefine/han-release/releases)
-
-<details>
-<summary><strong>What's new since 1.8.1</strong></summary>
-
-- Redesigned the workbench to make sessions and files easier to navigate.
-- Expanded 3D modeling with model previews, animation and web export.
-- Improved how Han builds and checks 2D and 3D web pages and interactive scenes.
-- Made questions and confirmations easier to handle during multi-step tasks.
-- Fixed bugs and improved stability.
-
-</details>
-
----
-
 ## Terminal-Bench 2.1 Results
 
 **Han v1.8.0 × DeepSeek-V4.1-Flash** · Max effort · Full 89-task single-sweep evaluation
