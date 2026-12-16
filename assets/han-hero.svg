@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Han — 让写代码，像海风一样轻">
+  <defs>
+    <linearGradient id="bg-sea" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0%" stop-color="#060D1A"/>
+      <stop offset="52%" stop-color="#09192F"/>
+      <stop offset="100%" stop-color="#073459"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="#00D2C1" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#0FB6F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060D1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="0.15" cy="0.45" r="0.45">
+      <stop offset="0%" stop-color="#1852EF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#060D1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave-a" x1="560" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1554F1" stop-opacity="0"/>
+      <stop offset="58%" stop-color="#159EF2" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00CEC5" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="wave-b" x1="640" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0097F2" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#0FB6F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00E5D1" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="logo-depth" x1="167" y1="18" x2="236" y2="238" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0FB6F1"/>
+      <stop offset=".52" stop-color="#1333B9"/>
+      <stop offset="1" stop-color="#245FF4"/>
+    </linearGradient>
+    <linearGradient id="logo-tide" x1="30" y1="28" x2="136" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D2C1"/>
+      <stop offset=".48" stop-color="#0097F2"/>
+      <stop offset="1" stop-color="#1852EF"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00D2C1"/>
+      <stop offset="55%" stop-color="#0FB6F1"/>
+      <stop offset="100%" stop-color="#245FF4"/>
+    </linearGradient>
+    <linearGradient id="pill-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132642" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0B172B" stop-opacity="0.92"/>
+    </linearGradient>
+    <clipPath id="hero-clip">
+      <rect width="1200" height="360" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Base ocean background -->
+    <rect width="1200" height="360" fill="url(#bg-sea)"/>
+    <rect width="1200" height="360" fill="url(#glow-cyan)"/>
+    <rect width="1200" height="360" fill="url(#glow-blue)"/>
+
+    <!-- Subtle engineering dot grid -->
+    <g fill="#7CC9F8" opacity="0.11">
+      <circle cx="880" cy="48" r="1.5"/><circle cx="916" cy="48" r="1.5"/><circle cx="952" cy="48" r="1.5"/><circle cx="988" cy="48" r="1.5"/><circle cx="1024" cy="48" r="1.5"/><circle cx="1060" cy="48" r="1.5"/><circle cx="1096" cy="48" r="1.5"/><circle cx="1132" cy="48" r="1.5"/>
+      <circle cx="880" cy="84" r="1.5"/><circle cx="916" cy="84" r="1.5"/><circle cx="952" cy="84" r="1.5"/><circle cx="988" cy="84" r="1.5"/><circle cx="1024" cy="84" r="1.5"/><circle cx="1060" cy="84" r="1.5"/><circle cx="1096" cy="84" r="1.5"/><circle cx="1132" cy="84" r="1.5"/>
+      <circle cx="880" cy="120" r="1.5"/><circle cx="916" cy="120" r="1.5"/><circle cx="952" cy="120" r="1.5"/><circle cx="988" cy="120" r="1.5"/><circle cx="1024" cy="120" r="1.5"/><circle cx="1060" cy="120" r="1.5"/><circle cx="1096" cy="120" r="1.5"/><circle cx="1132" cy="120" r="1.5"/>
+      <circle cx="880" cy="156" r="1.5"/><circle cx="916" cy="156" r="1.5"/><circle cx="952" cy="156" r="1.5"/><circle cx="988" cy="156" r="1.5"/><circle cx="1024" cy="156" r="1.5"/><circle cx="1060" cy="156" r="1.5"/><circle cx="1096" cy="156" r="1.5"/><circle cx="1132" cy="156" r="1.5"/>
+    </g>
+
+    <!-- Ocean wave ribbons -->
+    <path fill="url(#wave-a)" opacity="0.55" d="M620 128C810 228 930 16 1200 32V360H620Z"/>
+    <path fill="url(#wave-b)" opacity="0.65" d="M690 222C885 280 990 88 1200 122V360H690Z"/>
+    <path fill="url(#wave-a)" opacity="0.85" d="M640 356C880 352 1030 330 1200 202V360H640Z"/>
+
+    <!-- Top highlight hairline -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line)" opacity="0.85"/>
+
+    <!-- Official Han Logo Mark -->
+    <g transform="translate(56 48) scale(0.62)">
+      <path fill="url(#logo-depth)" d="M170 55C170 32 185 18 210 18H224Q236 18 236 30V201C236 224 221 238 196 238H182Q170 238 170 226Z"/>
+      <g fill="url(#logo-tide)">
+        <path d="M20 30Q20 18 32 18H48C73 18 88 32 88 55V68Q88 80 76 76C46 66 20 64 20 36Z"/>
+        <path d="M20 98Q20 86 32 90C51 96 70 106 94 106C128 106 145 78 179 78C214 78 236 104 236 144V192C236 160 210 133 179 133C145 133 130 157 94 157C69 157 54 151 38 145Q20 138 20 119Z"/>
+        <path d="M20 226V208C20 187 32 181 53 176L76 171Q88 168 88 180V201C88 224 73 238 48 238H32Q20 238 20 226Z"/>
+      </g>
+    </g>
+
+    <!-- Brand title & headline -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', 'Microsoft YaHei', sans-serif">
+      <text x="242" y="114" font-size="68" font-weight="800" fill="#F4FAFF" letter-spacing="-2">Han</text>
+
+      <!-- Version pill -->
+      <rect x="386" y="70" width="112" height="32" rx="16" fill="#00D2C1" fill-opacity="0.16" stroke="#00D2C1" stroke-opacity="0.6" stroke-width="1.2"/>
+      <text x="442" y="91" text-anchor="middle" font-size="14" font-weight="700" fill="#5EF2E3">v2.0.5 正式版</text>
+
+      <!-- Tagline -->
+      <text x="244" y="156" font-size="25" font-weight="600" fill="#D9EEFF" letter-spacing="0.5">让写代码，像海风一样轻。</text>
+      <text x="244" y="186" font-size="14.5" font-weight="400" fill="#8FB5D8">单文件 AI 编程工作台 · 本地短程态核（DA）驱动</text>
+      <text x="244" y="209" font-size="14.5" font-weight="400" fill="#7CA3C8">零依赖即开，为轻量开源模型提供旗舰级工程能力</text>
+    </g>
+
+    <!-- Right-side compact terminal preview card -->
+    <g transform="translate(848 44)">
+      <rect width="304" height="152" rx="14" fill="#071120" fill-opacity="0.86" stroke="#22456B" stroke-width="1.2"/>
+      <circle cx="20" cy="18" r="4.5" fill="#FB7185" opacity="0.85"/>
+      <circle cx="35" cy="18" r="4.5" fill="#F59E0B" opacity="0.85"/>
+      <circle cx="50" cy="18" r="4.5" fill="#34D399" opacity="0.85"/>
+      <text x="70" y="22" font-family="'Cascadia Code', Consolas, monospace" font-size="11" fill="#7CA3C8">han-workbench · DA active</text>
+      <line x1="0" y1="34" x2="304" y2="34" stroke="#183352" stroke-width="1"/>
+      <g font-family="'Cascadia Code', Consolas, monospace" font-size="11.5">
+        <text x="16" y="57" fill="#5EF2E3">$ han chat</text>
+        <text x="16" y="79" fill="#C7DDF4">[DA] 定位 3 个关联模块 · 并行验证</text>
+        <text x="16" y="101" fill="#8FB5D8">[KV] 缓存命中 92.3% · 零额外调用</text>
+        <text x="16" y="123" fill="#4ADE80">✓ 复现 → 修复 → 回归测试全绿</text>
+        <text x="16" y="141" fill="#6489B0">Desktop GUI · Terminal CLI · Web</text>
+      </g>
+    </g>
+
+    <!-- Bottom 4 KPI Metric Cards -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', 'Microsoft YaHei', sans-serif">
+      <!-- Card 1 -->
+      <rect x="48" y="238" width="262" height="90" rx="14" fill="url(#pill-bg)" stroke="#1D4068" stroke-width="1.2"/>
+      <rect x="48" y="238" width="262" height="3" rx="1.5" fill="#00D2C1"/>
+      <text x="68" y="264" font-size="12" font-weight="600" fill="#7FA6CC">Windows 桌面版压缩包</text>
+      <text x="68" y="297" font-size="28" font-weight="800" fill="#5EF2E3">10.4 MiB</text>
+      <text x="68" y="317" font-size="11.5" fill="#9BBAD8">零运行时依赖 · 解压即用</text>
+
+      <!-- Card 2 -->
+      <rect x="328" y="238" width="262" height="90" rx="14" fill="url(#pill-bg)" stroke="#1D4068" stroke-width="1.2"/>
+      <rect x="328" y="238" width="262" height="3" rx="1.5" fill="#34D399"/>
+      <text x="348" y="264" font-size="12" font-weight="600" fill="#7FA6CC">Terminal-Bench 2.1 单轮通过率 · v1.8.0</text>
+      <text x="348" y="297" font-size="28" font-weight="800" fill="#4ADE80">91.01%</text>
+      <text x="348" y="317" font-size="11.5" fill="#9BBAD8">81/89 通过 · Hard 26/30 (86.7%)</text>
+
+      <!-- Card 3 -->
+      <rect x="608" y="238" width="262" height="90" rx="14" fill="url(#pill-bg)" stroke="#1D4068" stroke-width="1.2"/>
+      <rect x="608" y="238" width="262" height="3" rx="1.5" fill="#0FB6F1"/>
+      <text x="628" y="264" font-size="12" font-weight="600" fill="#7FA6CC">长程 KV-Cache 命中率 · v1.8.0</text>
+      <text x="628" y="297" font-size="28" font-weight="800" fill="#38BDF8">92.27%</text>
+      <text x="628" y="317" font-size="11.5" fill="#9BBAD8">短程态核本地保活 · 零额外模型调用</text>
+
+      <!-- Card 4 -->
+      <rect x="888" y="238" width="264" height="90" rx="14" fill="url(#pill-bg)" stroke="#1D4068" stroke-width="1.2"/>
+      <rect x="888" y="238" width="264" height="3" rx="1.5" fill="#F59E0B"/>
+      <text x="908" y="264" font-size="12" font-weight="600" fill="#7FA6CC">89 题成本（高峰 / 低谷）· v1.8.0</text>
+      <text x="908" y="297" font-size="28" font-weight="800" fill="#FBBF24">$11.17 / $5.59</text>
+      <text x="908" y="317" font-size="11.5" fill="#9BBAD8">单题成本 ¥0.92 / ¥0.46</text>
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="23.5" fill="none" stroke="#1E446E" stroke-width="1.5"/>
+  </g>
+</svg>

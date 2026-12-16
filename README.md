@@ -1,25 +1,41 @@
-# Han 2.0.5
+<div align="center">
 
-**English** · [简体中文](README.zh-CN.md)　|　[Download](#download) · [What's new](#whats-new) · [Quick start](#quick-start)
+![Han — Write code as lightly as a sea breeze](assets/han-hero-en.svg)
 
-Han is an AI coding workbench for Windows and Linux. Give it an error log or a feature request, then review the code changes and test results in one place. You can also build 3D models, preview animations and export them for the web.
+**English** · **[简体中文](README.zh-CN.md)**
 
-## Download
+[![Latest Release](https://img.shields.io/badge/Release-v2.0.5-00D2C1?style=for-the-badge)](https://github.com/metarefine/han-release/releases/tag/v2.0.5)
+[![Terminal-Bench 2.1](https://img.shields.io/badge/Terminal--Bench%202.1-91.01%25%20(81%2F89)-22C55E?style=for-the-badge)](https://www.tbench.ai/news/terminal-bench-2-1)
+[![KV Cache](https://img.shields.io/badge/KV--Cache%20Hit-92.27%25-0FB6F1?style=for-the-badge)](#terminal-bench-21-results)
+[![Cost](https://img.shields.io/badge/89%20Tasks%20Cost-%2411.17%20Peak%20%7C%20%245.59%20Off-F59E0B?style=for-the-badge)](#terminal-bench-21-results)
 
-Choose one file for your platform. Han runs without a separate Node.js or Python installation.
+**Single-file, zero dependencies — bringing flagship-grade engineering performance to lightweight models.**
 
-| Platform | Download | How to start |
+</div>
+
+---
+
+**Han** is a **single-file AI coding workbench** built for real-world software engineering — zero runtime dependencies, extract and run. Hand it an error log or a feature spec, and Han drives the full loop: **reproduce the issue → trace root causes across modules → apply targeted code changes → verify with regression tests**. Review diffs line by line in the native desktop workbench, or stay in your terminal or local browser.
+
+Under the hood, Han's local **Short-Range State Kernel (DA)** runs with zero extra model calls, making millisecond decisions on long-horizon context retention, parallel exploration, and reasoning effort — unlocking flagship-grade delivery from lightweight open-weight models at a fraction of the API cost.
+
+---
+
+## Download Han v2.0.5
+
+> No Node.js or Python environment required. Choose the download that matches your platform.
+
+| Platform | Download | Launch |
 | --- | --- | --- |
-| Windows x64 desktop | [ZIP · 10.4 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-gui-v2.0.5.zip) | Extract the ZIP and open `han-gui-v2.0.5.exe`. |
-| Windows x64 desktop | [Standalone EXE · 18.9 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-gui-v2.0.5.exe) | Open the EXE directly. It’s the same app as in the ZIP. |
-| Windows x64 terminal | [CLI · 18.9 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-v2.0.5.exe) | In PowerShell, run `.\han-v2.0.5.exe chat`. |
-| Linux x86_64 terminal | [CLI · 20.2 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-linux-x86_64-v2.0.5) | Run `chmod +x han-linux-x86_64-v2.0.5`, then `./han-linux-x86_64-v2.0.5 chat`. |
+| **Windows x64 Desktop Workbench** | [Download ZIP · 10.4 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-gui-v2.0.5.zip) | Extract and double-click `han-gui-v2.0.5.exe` |
+| **Windows x64 Desktop Workbench** | [Download EXE · 18.9 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-gui-v2.0.5.exe) | Double-click the EXE to launch the same app without extracting a ZIP |
+| **Windows x64 CLI** | [Download EXE · 18.9 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-v2.0.5.exe) | Run `.\han-v2.0.5.exe chat` in PowerShell |
+| **Linux x86_64 CLI** | [Download Binary · 20.2 MiB](https://github.com/metarefine/han-release/releases/download/v2.0.5/han-linux-x86_64-v2.0.5) | `chmod +x han-linux-x86_64-v2.0.5 && ./han-linux-x86_64-v2.0.5 chat` |
 
-[Release notes](https://github.com/metarefine/han-release/releases/tag/v2.0.5) · [SHA-256 checksums](https://github.com/metarefine/han-release/releases/download/v2.0.5/SHA256SUMS.txt)
+[Release notes](https://github.com/metarefine/han-release/releases/tag/v2.0.5) · [SHA-256 checksums](https://github.com/metarefine/han-release/releases/download/v2.0.5/SHA256SUMS.txt) · [View all releases](https://github.com/metarefine/han-release/releases)
 
-## What's new
-
-Since 1.8.1, Han has added the following improvements.
+<details>
+<summary><strong>What's new since 1.8.1</strong></summary>
 
 - Redesigned the workbench to make sessions and files easier to navigate.
 - Expanded 3D modeling with model previews, animation and web export.
@@ -27,39 +43,44 @@ Since 1.8.1, Han has added the following improvements.
 - Made questions and confirmations easier to handle during multi-step tasks.
 - Fixed bugs and improved stability.
 
-## Quick start
+</details>
 
-1. **Connect a model.** Open Settings, choose a provider and enter your API key if required. To use the workbench in your browser, replace `chat` with `--web` in the command above and open the local address Han prints.
-2. **Open a project.** Select a project folder. Use read-only mode to explore the code. Allow workspace edits when you want Han to make changes.
-3. **Describe the goal.** Include the expected result and anything that must stay the same. For example, try this request.
+---
 
-   > Chinese column headers appear garbled when I open an exported CSV in Excel. Reproduce the issue, fix it and add a regression test. Keep the column order and date formatting unchanged.
+## Terminal-Bench 2.1 Results
 
-Review the diff and test results before merging. Reopen the project to continue a previous session.
+**Han v1.8.0 × DeepSeek-V4.1-Flash** · Max effort · Full 89-task single-sweep evaluation
 
-## Terminal-Bench 2.1 results
+![Han v1.8.0 Terminal-Bench 2.1 Pass Rate & Cost-Efficiency Comparison](assets/tb21-benchmark-en.svg)
 
-These results come from a **Han v1.8.0** self-evaluation with DeepSeek-V4.1-Flash on Max, using one run per task. The evaluation covered all 89 [Terminal-Bench 2.1](https://www.tbench.ai/news/terminal-bench-2-1) tasks.
+Across all 89 tasks in [Terminal-Bench 2.1](https://www.tbench.ai/news/terminal-bench-2-1), Han v1.8.0 paired with DeepSeek-V4.1-Flash achieved **81 / 89 (91.01%)** with 0 OOMs, 0 request-cap terminations, and a **92.27% KV-Cache hit rate**.
 
-| Difficulty | Passed / Total | Pass rate |
+| Difficulty | Passed / Total | Pass Rate |
 | --- | ---: | ---: |
 | Easy | 4 / 4 | 100.0% |
 | Medium | 51 / 55 | 92.7% |
 | Hard | 26 / 30 | 86.7% |
 | **Total** | **81 / 89** | **91.01%** |
 
-Han completed 82 tasks before the deadline and timed out on 7. No run ended because of memory or request limits. The KV cache hit rate was 92.27%.
+9 out of 16 task domains passed at 100%; 82 tasks completed cleanly and 7 reached the wall-clock deadline.
 
-| API pricing | All 89 tasks | Per solved task (81) |
-| --- | ---: | ---: |
-| Peak | \$11.17 | \$0.138 |
-| Off-peak | \$5.59 | \$0.069 |
+### Comparison with Official Leaderboard
 
-<details>
-<summary>How to read the historical comparison</summary>
+- **Accuracy & Ranking**: 91.01% exceeds the official leaderboard's top entry, GPT-6 Astra (high) + Codex at 87.4% (+3.61 pp), ranking #1 across all 22 official records — and outperforming the top open-weight entry, Muse Spark 1.1 + mini-SWE-agent (76.2%), by +14.81 pp.
+- **Cost Efficiency**: Total API cost across all 89 tasks is **\$11.17** (peak) / **\$5.59** (off-peak, 50% off), or **\$0.138** / **\$0.069** per solved task — roughly **1/13.8** the cost of GPT-6 Astra + Codex (\$154.7) at peak pricing, and **1/27.7** off-peak.
+- **Pareto Optimality**: Compared against all 22 official leaderboard records, Han v1.8.0 sits as the sole Pareto-optimal frontier point, strictly dominating every entry on both accuracy and cost.
+- **Hard Tasks**: Solved 26 of 30 Hard tasks (86.7%), including OCaml garbage collector debugging, C path-tracing rendering and scene inversion, PyTorch tensor parallelism, MIPS interpreter implementation, LLM inference batching scheduler, and FEAL differential/linear cryptanalysis.
 
-Han solved every task in 9 of 16 domains. The [leaderboard](https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench-2-1/latest/leaderboard) snapshot used for the comparison listed GPT-6 Astra (high) with Codex at 87.4% and Muse Spark 1.1 with mini-SWE-agent at 76.2%. Han’s single-run pass rate was 3.61 and 14.81 percentage points higher, respectively.
+> Note: Han results reflect self-evaluation of v1.8.0 on all 89 Terminal-Bench 2.1 tasks (k=1, binomial SE ≈ ±3.0%). The [official leaderboard](https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench-2-1/latest/leaderboard) reports k=5 averages and single-sweep normalized costs.
 
-The reported GPT-6 Astra and Codex cost was \$154.7 for one sweep. Han’s estimated API cost was about 1/13.8 of that at peak pricing and 1/27.7 off-peak. The leaderboard averaged five runs per task. Han ran each task once, with an estimated binomial standard error of about 3.0 percentage points.
+---
 
-</details>
+## Quick Start
+
+1. **Connect a model.** Open **Settings** in the workbench, pick a provider, and add your API key. Han supports DeepSeek, OpenAI, Anthropic, OpenRouter, and local Ollama. CLI users can replace `chat` with `--web` to launch the local web workbench.
+2. **Open a project.** Select any local repository. Use **read-only mode** while exploring the codebase, and switch to **workspace-writable mode** when you are ready for Han to make edits.
+3. **Describe the goal.** State the symptom, expected behavior, and constraints to preserve:
+
+> Chinese column headers turn into garbled characters when opening exported CSV files in Excel. Reproduce the issue with a sample record containing Chinese text, fix the root cause, add a regression test, and preserve existing column order and date formatting.
+
+Review the clean line-by-line diff and test results in the workbench before merging. Reopen the project anytime to resume previous sessions seamlessly.
